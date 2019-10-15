@@ -2,4 +2,4 @@
 [MozART](MozART)	
 [Introduction](Introduction)
 # Tables
-[t_ counseling](t_ counseling)
+[t_counseling](t_counseling)
