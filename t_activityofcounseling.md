@@ -1,5 +1,3 @@
-# t_activityofcounseling
-
 Table that contains information about the various pre-ART sessions of patient.
 
 | Field Name                         | Type         | Length | Variable Description                                     | Options           |
