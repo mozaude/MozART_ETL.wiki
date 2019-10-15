@@ -1,5 +1,20 @@
 # Introduction
 
+### Collaborating Institutions:
+
+Mozambique Ministry of Health
+
+US Centers for Disease Control and Prevention (CDC)
+
+### Date: 
+
+October 15, 2019
+
+### Funding Source:
+
+The President's Emergency Plan for AIDS Relief (PEPFAR)
+
+
 PEPFAR funded clinical partners provide support to every province in Mozambique and are directly supporting antiretroviral (ART) scale-up and implementation activities in over 200 facilities. Historically (during 2004-7), patient-level data were routinely collected using paper registers at health facilities.
  
 However, PEPFAR-supported partners have been encouraged to transition from paper-based to electronic patient monitoring systems, to facilitate accurate evaluation and timely program management. Therefore, by April 2013, more than 40% of HIV care and treatment sites in the country use electronic patient tracking systems (EPTS) established by PEPFAR clinical partners.
