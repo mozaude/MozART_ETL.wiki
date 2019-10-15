@@ -1,5 +1,3 @@
-# Introduction
-
 ### Collaborating Institutions:
 
 Mozambique Ministry of Health
