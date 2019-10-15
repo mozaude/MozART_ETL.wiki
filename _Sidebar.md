@@ -1,7 +1,5 @@
 # Data Dictionary
 ## Overview
-
-[MozART](MozART)
 	
 [Introduction](Introduction)
 
