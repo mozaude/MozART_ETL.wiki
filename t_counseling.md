@@ -1,4 +1,4 @@
-Table that contains patient information about the summary of pre - ART counseling
+Table that contains patient information about the summary of pre - ART counseling.
 
 | Field Name                                | Type         | Length | Variable Description                                                             | Options                |
 |-------------------------------------------|--------------|--------|----------------------------------------------------------------------------------|------------------------|
