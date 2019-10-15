@@ -1,3 +1,3 @@
 # Overview
-### [Quick start](Quick-start)	
+### [MozART Data Dictionary](MozART Data Dictionary)	
 [Introduction](Introduction)
