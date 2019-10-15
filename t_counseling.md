@@ -1,4 +1,4 @@
-# Table: t_ counseling
+# Table: t_counseling
 
 Table that contains patient information about the summary of pre - ART counseling
 
