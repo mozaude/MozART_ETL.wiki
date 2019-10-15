@@ -1,5 +1,3 @@
-# t_patientclinicalbackground
-
 Table that contains clinical background of patient.
 
 | Field Name                       | Type      | Length | Variable Description                                   | Options                                                                                                                                                                                                                                                                                                                                                                                          |
